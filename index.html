@@ -1838,8 +1838,8 @@ if('serviceWorker' in navigator&&location.protocol.startsWith('http')){
   const old=!!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(old&&state==='menu')location.reload()});
   navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready)
-    .then(()=>{$('off').textContent='Prêt pour le mode avion · v7'})
-    .catch(()=>{$('off').textContent=old?'Prêt pour le mode avion · v7':'Pas encore enregistré hors ligne'});
+    .then(()=>{$('off').textContent='Prêt pour le mode avion · v8'})
+    .catch(()=>{$('off').textContent=old?'Prêt pour le mode avion · v8':'Pas encore enregistré hors ligne'});
 }
 </script>
 </body>
