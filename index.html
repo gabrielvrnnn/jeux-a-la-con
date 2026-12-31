@@ -1466,49 +1466,70 @@ G.blocs={
 const TROUS=[
   {P:2,d:[50,144],t:[50,34]},{P:2,d:[50,144],t:[50,26],m:[[30,78,40,8]]},{P:2,d:[24,144],t:[76,26],m:[[0,84,50,8]]},{P:2,d:[76,144],t:[30,30],s:[[56,76,20,12]]},{P:2,d:[50,144],t:[50,28],p:[[8,56,84,44,26,0]]},{P:2,d:[20,144],t:[80,34],c:[[44,86,16,11]]},
   {P:2,d:[50,144],t:[50,22],m:[[0,62,38,8],[62,62,38,8],[32,104,36,8]]},{P:2,d:[50,144],t:[50,22],v:[[82,34,32]]},{P:4,d:[14,144],t:[86,22],m:[[28,82,9,78],[63,0,9,78]]},{P:3,d:[20,144],t:[80,144],m:[[45,52,10,108]]},{P:2,d:[50,144],t:[50,26],r:[[50,84,28,1.3]]},{P:4,d:[20,144],t:[78,28],m:[[0,104,58,8],[42,56,58,8]]},{P:2,d:[50,144],t:[50,30],o:[[30,92,6],[50,76,6],[70,92,6],[38,56,6],[62,56,6]]},{P:2,d:[50,144],t:[50,26],c:[[24,78,22,10],[82,78,16,10]]},{P:2,d:[50,144],t:[50,30],p:[[0,50,100,60,0,42]]},{P:2,d:[84,144],t:[16,26],s:[[30,62,20,13],[70,98,18,12]],m:[[44,40,8,34]]},
-  {P:3,d:[50,146],t:[50,82],m:[[24,98,52,7],[24,60,7,38],[69,60,7,38]]},{P:2,d:[50,146],t:[50,22],v:[[58,36,38],[106,36,-46]]},{P:4,d:[14,146],t:[86,22],r:[[50,80,24,1.6]],m:[[0,112,40,7],[60,44,40,7]]},{P:2,d:[50,146],t:[50,34],c:[[50,66,18,8],[14,42,9,16],[86,42,9,16]]},{P:3,d:[14,146],t:[14,20],m:[[0,80,68,8]],p:[[68,50,32,70,-34,0]],s:[[84,34,12,10]]},{P:2,d:[50,146],t:[50,20],m:[[20,44,8,40],[72,44,8,40],[28,76,13,8],[59,76,13,8]],v:[[112,30,36]]},{P:3,d:[84,146],t:[84,20],m:[[56,64,44,8]],c:[[26,64,16,12]]},{P:2,d:[50,146],t:[50,24],p:[[0,40,50,80,40,0],[50,40,50,80,-40,0]],c:[[50,84,9,8]]},{P:5,d:[12,146],t:[88,20],m:[[0,118,70,7],[30,84,70,7],[0,50,70,7]]},{P:2,d:[50,146],t:[50,26],o:[[50,46,6],[32,38,5],[68,38,5],[34,92,7],[66,92,7],[50,112,5]]},{P:3,d:[20,146],t:[80,30],s:[[80,54,20,9]],c:[[34,92,20,10]],r:[[72,92,18,-1.8]]},{P:2,d:[50,146],t:[50,20],p:[[0,30,100,46,0,50]],m:[[38,88,24,8]]}];
+  {P:3,d:[50,146],t:[50,82],m:[[24,98,52,7],[24,60,7,38],[69,60,7,38]]},{P:2,d:[50,146],t:[50,22],v:[[58,36,38],[106,36,-46]]},{P:4,d:[14,146],t:[86,22],r:[[50,80,24,1.6]],m:[[0,112,40,7],[60,44,40,7]]},{P:2,d:[50,146],t:[50,34],c:[[50,66,18,8],[14,42,9,16],[86,42,9,16]]},{P:3,d:[14,146],t:[14,20],m:[[0,80,68,8]],p:[[68,50,32,70,-34,0]],s:[[84,34,12,10]]},{P:2,d:[50,146],t:[50,20],m:[[20,44,8,40],[72,44,8,40],[28,76,13,8],[59,76,13,8]],v:[[112,30,36]]},{P:3,d:[84,146],t:[84,20],m:[[56,64,44,8]],c:[[26,64,16,12]]},{P:2,d:[50,146],t:[50,24],p:[[0,40,50,80,40,0],[50,40,50,80,-40,0]],c:[[50,84,9,8]]},{P:5,d:[12,146],t:[88,20],m:[[0,118,70,7],[30,84,70,7],[0,50,70,7]]},{P:2,d:[50,146],t:[50,26],o:[[50,46,6],[32,38,5],[68,38,5],[34,92,7],[66,92,7],[50,112,5]]},{P:3,d:[20,146],t:[80,30],s:[[80,54,20,9]],c:[[34,92,20,10]],r:[[72,92,18,-1.8]]},{P:2,d:[50,146],t:[50,20],p:[[0,30,100,46,0,50]],m:[[38,88,24,8]]},
+  {P:3,d:[14,148],t:[50,82],m:[[26,62,48,6],[26,62,6,44],[68,62,6,44],[26,106,20,6]]},{P:3,d:[50,148],t:[50,16],m:[[0,112,41,7],[59,112,41,7],[0,40,41,7],[59,40,41,7]],r:[[50,76,22,1.8]]},{P:3,d:[10,148],t:[90,14],c:[[30,110,20,9],[70,76,20,9],[30,42,20,9]]},{P:2,d:[50,148],t:[50,20],v:[[44,40,44],[78,40,-38],[112,40,50]]},{P:3,d:[12,148],t:[12,84],m:[[0,108,60,7]],c:[[84,84,12,10]],s:[[50,70,16,10]]},{P:2,d:[50,148],t:[50,30],c:[[50,52,14,6],[26,30,7,14],[74,30,7,14]]},
+  {P:3,d:[84,148],t:[16,60],m:[[30,30,7,70],[0,100,37,7]]},{P:2,d:[50,148],t:[50,24],o:[[20,60,6],[40,60,6],[60,60,6],[80,60,6],[30,90,6],[50,90,6],[70,90,6]]},{P:3,d:[12,148],t:[88,148],m:[[44,60,12,100]],r:[[50,30,20,2]],s:[[78,90,16,12]]},{P:2,d:[50,148],t:[50,22],p:[[0,60,33,70,0,-45],[33,60,34,70,0,50],[67,60,33,70,0,-45]]},{P:3,d:[16,148],t:[84,20],m:[[0,90,40,7],[60,90,40,7],[47,40,7,30]]},{P:2,d:[50,148],t:[50,40],m:[[36,56,28,6]],c:[[14,60,12,14],[86,60,12,14]]}];
+// coups du sort : un seul au début, puis ils se cumulent
+const SORT={turb:'Turbulences !',balade:'Le trou se balade',poule:'Attention à la poule',savon:'Sol savonné',nuit:'Extinction des feux',tremble:'Trop de café, tu trembles',aimant:'Aspirateur en marche'};
 G.golf={
   e:'',n:'Mini-Golf de Couloir',d:'',c:'',
-  help:'Tire en arrière, vise, lâche.\nDose bien : trop fort, la balle saute par-dessus le trou.\nLe par, c’est le nombre de coups normal.\nChaque coup de trop mange ton rab.\nPlus de rab, c’est fini. Sous le par, tu en regagnes.\nLes trous changent à chaque partie et se corsent :\nva le plus loin possible.',
-  sv0:1,start(){this.no=0;this.ra=5;this.vu=[];this.S=[...Array(16)].map((_,i)=>{const z=1-(2*i+1)/16,q=Math.sqrt(1-z*z),a=i*2.4;return[q*Math.cos(a),q*Math.sin(a),z]});this.trou()},
-  save(){return this.b&&!this.mv&&this.ca<=0?{no:this.no,ra:this.ra,vu:this.vu,k:this.k,f:this.f,T:this.T,bx:this.b.x,by:this.b.y,ess:this.ess}:null},
-  load(s){if(s.ra===undefined)throw 0;this.no=s.no;this.ra=s.ra;this.vu=s.vu;this.pose(s.k,s.f);this.T=s.T;this.b.x=s.bx;this.b.y=s.by;this.ess=s.ess},
-  trou(){const[a,b]=this.no<4?[0,6]:this.no<10?[6,16]:[16,TROUS.length];let L=[];for(let k=this.no?a:0;k<(this.no?b:1);k++)if(!this.vu.includes(k))L.push(k);if(!L.length){this.vu=this.vu.slice(-3);for(let k=a;k<b;k++)if(!this.vu.includes(k))L.push(k)}const k=pick(L);this.vu.push(k);const f=Math.random()<.5;for(let i=0;i<40;i++){this.pose(k,f);this.varie();if(this.passe())return}this.pose(k,f)},
+  help:'Tire en arrière, vise, lâche.\nDose bien : trop fort, la balle saute par-dessus le trou.\nLe par, c’est le nombre de coups normal.\nChaque coup de trop mange ton rab.\nPlus de rab, c’est fini. Sous le par, tu en regagnes.\nLe café renversé coûte un coup.\nÇa se corse vite : va le plus loin possible.',
+  sv0:1,start(){this.no=0;this.ra=4;this.vu=[];this.S=[...Array(16)].map((_,i)=>{const z=1-(2*i+1)/16,q=Math.sqrt(1-z*z),a=i*2.4;return[q*Math.cos(a),q*Math.sin(a),z]});this.trou()},
+  save(){return this.b&&!this.mv&&this.ca<=0?{no:this.no,ra:this.ra,vu:this.vu,k:this.k,f:this.f,T:this.T,a:this.a,bx:this.b.x,by:this.b.y,ess:this.ess}:null},
+  load(s){if(s.ra===undefined)throw 0;if(!s.T.e)throw 0;this.no=s.no;this.ra=s.ra;this.vu=s.vu;this.pose(s.k,s.f);this.T=s.T;this.a=this.a0=s.a||0;this.b.x=s.bx;this.b.y=s.by;this.ess=s.ess},
+  trou(){const[a,b]=this.no<2?[0,6]:this.no<5?[6,16]:[8,TROUS.length];let L=[];for(let k=this.no?a:0;k<(this.no?b:1);k++)if(!this.vu.includes(k))L.push(k);if(!L.length){this.vu=this.vu.slice(-3);for(let k=a;k<b;k++)if(!this.vu.includes(k))L.push(k)}const k=pick(L);this.vu.push(k);const f=Math.random()<.5;for(let i=0;i<60;i++){this.pose(k,f);this.varie();if(this.passe()){this.annonce();return}}this.pose(k,f)},
   pose(k,f){this.k=k;this.f=f;const T=TROUS[k],F=a=>f?100-a:a,z=q=>[f?100-q[0]-q[2]:q[0],...q.slice(1)],e=q=>[F(q[0]),...q.slice(1)];
-    this.T={P:T.P,t:e(T.t),m:(T.m||[]).map(z),o:(T.o||[]).map(e),c:(T.c||[]).map(e),s:(T.s||[]).map(e),p:(T.p||[]).map(z).map(q=>f?[q[0],q[1],q[2],q[3],-q[4],q[5]]:q),v:T.v||[],r:(T.r||[]).map(e)};
-    this.b={x:F(T.d[0]),y:T.d[1],vx:0,vy:0};this.dep=[this.b.x,this.b.y];this.ess=0;this.mv=false;this.vi=null;this.ca=0;this.a=0;this.fo=false},
+    this.T={P:T.P,t:e(T.t),m:(T.m||[]).map(z),o:(T.o||[]).map(e),c:(T.c||[]).map(e),s:(T.s||[]).map(e),p:(T.p||[]).map(z).map(q=>f?[q[0],q[1],q[2],q[3],-q[4],q[5]]:q),v:T.v||[],r:(T.r||[]).map(e),w:[],e:[],bal:null,q:null,ai:null};
+    this.b={x:F(T.d[0]),y:T.d[1],vx:0,vy:0};this.dep=[this.b.x,this.b.y];this.ess=0;this.mv=false;this.vi=null;this.ca=0;this.a=this.a0=0;this.fo=false},
   // deux fois le même trou n'existe pas : tout bouge un peu, et des obstacles s'ajoutent au fil de la partie
   varie(){
     const T=this.T,b=this.b,j=(v,d,a,z)=>clamp(v+(Math.random()*2-1)*d,a,z),n=this.no;if(!n)return;
-    T.t=[j(T.t[0],8,9,91),j(T.t[1],6,12,146)];b.x=j(b.x,8,8,92);this.dep=[b.x,b.y];this.a=Math.random()*20;
+    T.t=[j(T.t[0],8,9,91),j(T.t[1],6,12,146)];b.x=j(b.x,8,8,92);this.dep=[b.x,b.y];this.a=this.a0=Math.random()*20;
     for(const m of T.m){m[1]=j(m[1],4,0,150);if(m[0]>0&&m[0]+m[2]<100)m[0]=j(m[0],3,1,99-m[2])}
     for(const L of[T.o,T.c,T.s,T.r])for(const q of L){q[0]=j(q[0],5,4,96);q[1]=j(q[1],5,8,140)}
     T.p=T.p.map(q=>[...q.slice(0,4),q[4]*j(1,.25,.7,1.25),q[5]*j(1,.2,.7,1.15)]);T.v=T.v.map(q=>[j(q[0],4,20,130),q[1],q[2]*j(1,.25,.7,1.3)]);T.r=T.r.map(q=>[q[0],q[1],q[2],q[3]*(Math.random()<.5?-1:1)*j(1,.25,.7,1.3)]);
     const loin=(X,Y,d)=>Math.hypot(X-T.t[0],Y-T.t[1])>d&&Math.hypot(X-b.x,Y-b.y)>d;
-    for(let k=Math.min(3,Math.floor((n+2)/5)),e=0;k>0&&e<60;e++){const X=R(10,90),Y=R(30,126),z=Math.random();
+    for(let k=Math.min(3,Math.floor((n+3)/4)),e=0;k>0&&e<60;e++){const X=R(10,90),Y=R(30,126),z=Math.random();
       if(z<.35){if(!loin(X,Y,15))continue;T.o.push([X,Y,R(4.5,6.5)])}else if(z<.6){if(!loin(X,Y,22))continue;T.c.push([X,Y,R(8,13),R(6,9)])}else if(z<.8){if(!loin(X,Y,18))continue;T.s.push([X,Y,R(10,16),R(8,11)])}
       else{const w=R(26,44),h=R(24,40),g=Math.random()*4|0,q=R(20,42);T.p.push([clamp(X-w/2,0,100-w),clamp(Y-h/2,14,130-h),w,h,[q,-q,0,0][g],[0,0,q,-q][g]])}
       k--}
+    this.sorts();
   },
+  // tire au sort les coups du sort de ce trou
+  sorts(){
+    const T=this.T,n=this.no,L=melange(Object.keys(SORT)).slice(0,n<3?0:n<8?1:n<15?2:3);T.e=L;
+    for(const s of L){
+      if(s==='turb'){const g=Math.random()*6.3,q=R(18,30);T.p.push([0,0,100,160,Math.cos(g)*q,Math.sin(g)*q])}
+      if(s==='balade')T.bal=[T.t[0],R(10,18),R(.7,1.2)+n*.015];
+      if(s==='poule')T.q={y:clamp((this.b.y+T.t[1])/2+R(-14,14),20,132),v:R(20,32)+n*.5,c:0};
+      if(s==='savon')for(let i=0;i<2;i++)T.w.push([R(18,82),R(34,120),R(16,24),R(12,18)]);
+      if(s==='aimant'){let X,Y,i=0;do{X=R(12,88);Y=R(24,120)}while(i++<30&&(Math.hypot(X-T.t[0],Y-T.t[1])<20||Math.hypot(X-this.b.x,Y-this.b.y)<26));T.ai=[X,Y]}
+    }
+    if(T.bal){const[x0,am]=T.bal;T.bal[0]=clamp(x0,am+8,92-am)}
+  },
+  annonce(){if(this.T.e.length)setTimeout(()=>{if(cur===this&&state==='play')this.T.e.forEach((s,i)=>pop(SORT[s],W/2,H*.32+i*34,'#ffc93c'))},60)},
+  poule(){const q=this.T.q,p=(this.a*q.v)%168;return p<84?[8+p,1]:[176-p,-1]},
   // reste-t-il un chemin assez large entre la balle et le trou ?
   passe(){
     const T=this.T,N=25,L=40,K=(X,Y)=>T.m.some(m=>X>m[0]-4&&X<m[0]+m[2]+4&&Y>m[1]-4&&Y<m[1]+m[3]+4)||T.c.some(([a,o,p,q])=>((X-a)/(p+2.5))**2+((Y-o)/(q+2.5))**2<1)||T.o.some(([a,o,q])=>Math.hypot(X-a,Y-o)<q+4),i0=(this.b.y/4|0)*N+(this.b.x/4|0),i1=(T.t[1]/4|0)*N+(T.t[0]/4|0),vu=new Set([i0]),Q=[i0];
-    if(K(...T.t)||K(this.b.x,this.b.y))return false;
+    if(K(...T.t)||K(this.b.x,this.b.y)||(T.bal&&[-1,-.5,.5,1].some(k=>K(T.bal[0]+T.bal[1]*k,T.t[1]))))return false;
     for(const c of Q){if(c===i1)return true;const i=c%N,j=c/N|0;for(const[a,o]of[[1,0],[-1,0],[0,1],[0,-1]]){const p=i+a,q=j+o,z=q*N+p;if(p<0||q<0||p>=N||q>=L||vu.has(z)||K(p*4+2,q*4+2))continue;vu.add(z);Q.push(z)}}
     return false},
   // le trou rétrécit doucement au fil de la partie
-  ray(){return Math.max(4.1,5.5-this.no*.05)},
+  ray(){return Math.max(3.8,5.5-this.no*.08)},
   geo(){const e=Math.min((W-24)/100,(H-66)/160);return{e,X:(W-e*100)/2,Y:50+(H-66-e*160)/2}},
   // tout ce qui bouge accélère au fil de la partie
-  vit(){return Math.min(1.8,1+this.no*.025)},
+  vit(){return Math.min(2.2,1+this.no*.035)},
   murs(){return this.T.m.concat(this.T.v.map(([y,w,v])=>{const L=100-w,p=(this.a*Math.abs(v)*this.vit()+(v<0?L:0))%(L*2);return[p<L?p:2*L-p,y,w,11,1]}))},
   down(a,b){if(!this.mv&&this.ca<=0)this.vi={a,b,x:0,y:0}},
   move(a,b){const v=this.vi;if(!v)return;const q=this.geo(),dx=(v.a-a)/q.e,dy=(v.b-b)/q.e,m=Math.min(1,42/(Math.hypot(dx,dy)||1));v.x=dx*m;v.y=dy*m},
-  up(){const v=this.vi;this.vi=null;if(!v||Math.hypot(v.x,v.y)<2.5)return;this.dep=[this.b.x,this.b.y];this.b.vx=v.x*4.6;this.b.vy=v.y*4.6;this.mv=true;this.fo=false;this.ess++;if(this.ess>this.T.P)this.ra--;beep(700,.035,'square',300)},
+  // main qui tremble : la visée oscille, à toi de lâcher au bon moment
+  trem(v){if(!this.T.e.includes('tremble'))return v;const g=.11*Math.sin(this.a*7)+.05*Math.sin(this.a*12.7),c=Math.cos(g),n=Math.sin(g);return{x:v.x*c-v.y*n,y:v.x*n+v.y*c}},
+  up(){let v=this.vi;this.vi=null;if(!v||this.mv||this.ca>0||Math.hypot(v.x,v.y)<2.5)return;v=this.trem(v);this.dep=[this.b.x,this.b.y];this.b.vx=v.x*4.6;this.b.vy=v.y*4.6;this.mv=true;this.fo=false;this.ess++;if(this.ess>this.T.P)this.ra--;beep(700,.035,'square',300)},
   tape(nx,ny,re,vx=0,vy=0){const b=this.b,v=(b.vx-vx)*nx+(b.vy-vy)*ny;if(v<0){b.vx-=(1+re)*v*nx;b.vy-=(1+re)*v*ny;if(v<-14)beep(190,.03);if(Math.hypot(b.vx,b.vy)>3)this.mv=true}},
   update(dt){
     this.a+=dt;if(this.ca>0){this.ca-=dt;if(this.ca<=0){this.no++;this.trou()}return}
-    const b=this.b,T=this.T,[tx,ty]=T.t,r=2.9,HR=this.ray(),M=this.murs(),vt=this.vit();
+    const b=this.b,T=this.T;if(T.bal)T.t[0]=T.bal[0]+T.bal[1]*Math.sin(this.a*T.bal[2]);const[tx,ty]=T.t,r=2.9,HR=this.ray(),M=this.murs(),vt=this.vit();
     for(let s=0;s<8;s++){
       const h=dt/8,x0=b.x,y0=b.y;b.x+=b.vx*h;b.y+=b.vy*h;
       if(b.x<r){b.x=r;this.tape(1,0,.55)}if(b.x>100-r){b.x=100-r;this.tape(-1,0,.55)}if(b.y<r){b.y=r;this.tape(0,1,.55)}if(b.y>160-r){b.y=160-r;this.tape(0,-1,.55)}
@@ -1517,26 +1538,30 @@ G.golf={
         this.tape(dx,dy,.55);if(m[4]&&Math.hypot(b.vx,b.vy)<14){b.vx+=dx*22;b.vy+=dy*22;this.mv=true}}
       for(const[a,o,q]of T.o){const dx=b.x-a,dy=b.y-o,d=Math.hypot(dx,dy)||1;if(d<q+r){b.x=a+dx/d*(q+r);b.y=o+dy/d*(q+r);this.tape(dx/d,dy/d,.75)}}
       for(const[a,o,l,w0]of T.r){const w=w0*vt*(this.f?-1:1),g=this.a*w,c=Math.cos(g),n=Math.sin(g),t=clamp((b.x-a)*c+(b.y-o)*n,-l,l),dx=b.x-a-t*c,dy=b.y-o-t*n,d=Math.hypot(dx,dy)||1;if(d<r+2.4){b.x=a+t*c+dx/d*(r+2.4);b.y=o+t*n+dy/d*(r+2.4);this.tape(dx/d,dy/d,.5,-t*n*w,t*c*w)}}
+      if(T.q){T.q.c-=h;const[X,k]=this.poule(),dx=b.x-X,dy=b.y-T.q.y,d=Math.hypot(dx,dy)||1;if(d<8.5&&T.q.c<=0){T.q.c=.5;const g=Math.atan2(dy,dx)+R(-.5,.5),v=R(70,120);b.vx=Math.cos(g)*v+k*15;b.vy=Math.sin(g)*v;this.mv=true;this.vi=null;pop('COT !',X/100*W,H*.4);beep(700,.09,'square',400)}}
       b.x=clamp(b.x,r,100-r);b.y=clamp(b.y,r,160-r);
       const v=Math.hypot(b.vx,b.vy);if(!v)continue;
       // la balle roule : freinage constant de la moquette, plus fort dans les miettes
       const ds=Math.hypot(b.x-x0,b.y-y0);if(ds){const ux=b.vx/v,uy=b.vy/v,g=ds/r,c=Math.cos(g),n=Math.sin(g);for(const p of this.S){const u=p[0]*ux+p[1]*uy,z=p[2],k=u*c+z*n-u;p[2]=z*c-u*n;p[0]+=ux*k;p[1]+=uy*k}}
-      for(const q of T.p)if(b.x>q[0]&&b.x<q[0]+q[2]&&b.y>q[1]&&b.y<q[1]+q[3]){b.vx+=q[4]*h;b.vy+=q[5]*h}
-      const sa=T.s.some(([a,o,p,q])=>((b.x-a)/p)**2+((b.y-o)/q)**2<1),w=Math.hypot(b.vx,b.vy),k=Math.max(0,w-(sa?270:92)*h)/(w||1);b.vx*=k;b.vy*=k;
+      // pentes et aspirateur, plafonnés pour que la balle finisse toujours par s'arrêter
+      let ax=0,ay=0;for(const q of T.p)if(b.x>q[0]&&b.x<q[0]+q[2]&&b.y>q[1]&&b.y<q[1]+q[3]){ax+=q[4];ay+=q[5]}
+      if(T.ai){const dx=T.ai[0]-b.x,dy=T.ai[1]-b.y,d=Math.hypot(dx,dy)||1;if(d<34){const q=75*(1-d/34)*Math.min(1,d/6);ax+=dx/d*q;ay+=dy/d*q}}
+      const sv=T.w.some(([a,o,p,q])=>((b.x-a)/p)**2+((b.y-o)/q)**2<1),am=Math.hypot(ax,ay),ak=Math.min(1,(sv?14:78)/(am||1));b.vx+=ax*ak*h;b.vy+=ay*ak*h;
+      const sa=T.s.some(([a,o,p,q])=>((b.x-a)/p)**2+((b.y-o)/q)**2<1),w=Math.hypot(b.vx,b.vy),k=Math.max(0,w-(sa?270:sv?24:92)*h)/(w||1);b.vx*=k;b.vy*=k;
       // le trou : il faut arriver doucement, et d'autant plus qu'on est décentré
       const D=Math.hypot(b.x-tx,b.y-ty);
       if(D<HR){const V=Math.hypot(b.vx,b.vy);
-        if(V<58-D*5)return this.dedans();
+        if(V<Math.max(42,58-this.no)-D*5)return this.dedans();
         if(!this.fo&&D<4){this.fo=true;pop('Trop fort !',W/2,H*.4);beep(300,.08,'sine',500)}
         // le bord dévie un peu la balle et la freine
         const u=(D?1/D:0)*h*70;b.vx+=(tx-b.x)*u;b.vy+=(ty-b.y)*u;b.vx*=1-1.6*h;b.vy*=1-1.6*h}
-      if(T.c.some(([a,o,p,q])=>((b.x-a)/p)**2+((b.y-o)/q)**2<.85)){bad();pop('PLOUF, le café !',W/2,H*.45);[b.x,b.y]=this.dep;b.vx=b.vy=0}
+      if(T.c.some(([a,o,p,q])=>((b.x-a)/p)**2+((b.y-o)/q)**2<.85)){bad();pop('PLOUF ! +1 coup',W/2,H*.45);[b.x,b.y]=this.dep;b.vx=b.vy=0;this.ess++;if(this.ess>T.P)this.ra--;break}
     }
     if(this.mv&&Math.hypot(b.vx,b.vy)<1){b.vx=b.vy=0;this.mv=false}
     if(!this.mv&&this.ess>=T.P&&this.ra<=0){bad();end('','Plus de rab !',score+(score>1?' trous rentrés.':' trou rentré.'))}
   },
-  dedans(){const b=this.b,e=this.ess-this.T.P;score++;const g=e<0?(this.no<15?-e:1):0;this.ra=Math.min(6,this.ra+g);this.ca=1.3;[b.x,b.y]=this.T.t;b.vx=b.vy=0;this.mv=false;this.vi=null;good();
-    pop(this.ess===1?'TROU EN UN ! Rab +'+g:e<0?'BIRDIE ! Rab +'+g:e===0?'PAR, propre':e===1?'BOGEY':'OUF, dedans',W/2,H*.4,'#ffc93c')},
+  dedans(){const b=this.b,e=this.ess-this.T.P;score++;const g=e<0&&(this.no<12||(this.no<25&&this.ess===1))&&this.ra<4?1:0;this.ra+=g;this.ca=1.3;[b.x,b.y]=this.T.t;b.vx=b.vy=0;this.mv=false;this.vi=null;good();
+    pop(this.ess===1?'TROU EN UN !'+(g?' Rab +1':''):e<0?'BIRDIE !'+(g?' Rab +1':''):e===0?'PAR, propre':e===1?'BOGEY':'OUF, dedans',W/2,H*.4,'#ffc93c')},
   draw(){
     rect(0,0,W,H,'#efe6fb');for(let i=0;i<H;i+=90)for(const s of[-1,1])for(let k=0;k<Math.ceil((W/2-190)/60)+1;k++)boite(W/2+s*(222+k*62)-24,i+10,48,68,'#6d8bf5',12,4);
     const{e,X,Y}=this.geo(),T=this.T,b=this.b,bx=X+b.x*e,by=Y+b.y*e,ov_=(a,o,p,q,c)=>{x.fillStyle=c;x.beginPath();x.ellipse(X+a*e,Y+o*e,p,q,0,0,7);x.fill()};boite(X-5,Y-5,e*100+10,e*160+10,'#c98a55',14,5,1);rect(X,Y,e*100,e*160,'#7fd45c',8);
@@ -1544,14 +1569,19 @@ G.golf={
     for(const[a,o,w,h,ax,ay]of T.p){rect(X+a*e,Y+o*e,w*e,h*e,'#2f8f4338',10);const g=Math.atan2(ay,ax),n=Math.hypot(ax,ay)>38?2:1,t=performance.now()/900%1;x.strokeStyle='#2f8f43';x.lineWidth=4;x.lineCap=x.lineJoin='round';
       for(let i=8;i<w;i+=17)for(let j=8;j<h;j+=17)for(let k=0;k<n;k++){x.save();x.globalAlpha=.75*Math.sin(t*Math.PI);x.translate(X+(a+i)*e,Y+(o+j)*e);x.rotate(g);x.translate((t-.5)*20-k*9,0);x.beginPath();x.moveTo(-4,-7);x.lineTo(4,0);x.lineTo(-4,7);x.stroke();x.restore()}}
     for(const[a,o,p,q]of T.s){ov_(a,o,p*e,q*e,'#e0b872');ov_(a,o,p*e-4,q*e-4,'#f3d79b');for(let i=0;i<26;i++){const g=i*2.4,k=Math.sqrt(i/26)*.88;disc(X+(a+Math.cos(g)*p*k)*e,Y+(o+Math.sin(g)*q*k)*e,2.4,i%2?'#c98a55':'#e0b063')}}
+    for(const[a,o,p,q]of T.w){ov_(a,o,p*e,q*e,'#bfeaffcc');ov_(a-p*.3,o-q*.35,p*e*.3,q*e*.16,'#ffffffcc');for(let i=0;i<7;i++){const g=i*2.4,k=.3+.08*i;disc(X+(a+Math.cos(g)*p*k)*e,Y+(o+Math.sin(g)*q*k)*e,3+i%3*1.6,'#ffffff99','#8fd3e6',1.5)}}
+    if(T.ai){const t=performance.now()/1000%1;for(let i=0;i<4;i++){x.globalAlpha=.55*(i+t<1?1-0:1)*Math.min(1,(4-i-1+t));disc(X+T.ai[0]*e,Y+T.ai[1]*e,Math.max(1,(i+1-t)*8.5*e),null,'#6d3fe0',3)}x.globalAlpha=1;disc(X+T.ai[0]*e,Y+T.ai[1]*e,4*e,'#6d3fe0',INK,4);disc(X+T.ai[0]*e,Y+T.ai[1]*e,2*e,INK)}
     for(const[a,o,p,q]of T.c){ov_(a,o,p*e+4,q*e+4,INK);ov_(a,o,p*e,q*e,'#8a4b2c');ov_(a-p*.3,o-q*.3,p*e*.35,q*e*.2,'#b06a40')}
     const hr=this.ray(),[tX,tY]=T.t,tx=X+tX*e,ty=Y+tY*e;ov_(tX,tY,hr*e+2.5,hr*.93*e+2.5,'#ffffffaa');ov_(tX,tY,hr*e,hr*.93*e,INK);
     for(const m of this.murs()){const a=X+m[0]*e,o=Y+m[1]*e;if(m[4]){boite(a,o,m[2]*e,m[3]*e,'#cfd6e3',8,4,1);rect(a+6,o+5,m[2]*e-12,6,'#f2494f',3)}else{boite(a,o,m[2]*e,m[3]*e,'#8b5cf0',7,4,1);rect(a+5,o+3,m[2]*e-10,4,'#ffffff66',2)}}
     for(const[a,o,q]of T.o){disc(X+a*e,Y+o*e+4,q*e,INK,INK,5);disc(X+a*e,Y+o*e,q*e-1,'#ff7a6b',INK,4);disc(X+a*e,Y+o*e,q*e*.45,'#fff')}
     for(const[a,o,l,w]of T.r){const g=this.a*w*this.vit()*(this.f?-1:1),c=Math.cos(g)*l*e,n=Math.sin(g)*l*e,A_=X+a*e,O=Y+o*e;lg_(A_-c,O-n+4,A_+c,O+n+4,4.8*e+6,INK);lg_(A_-c,O-n,A_+c,O+n,4.8*e+6,INK);lg_(A_-c,O-n,A_+c,O+n,4.8*e-2,'#ffc93c');disc(A_,O,3.4*e,'#f2494f',INK,4)}
-    // la visée montre la moitié du chemin que ferait la balle sur du plat
-    const v=this.vi;if(v&&(v.x||v.y)){const l=Math.hypot(v.x,v.y),d=(l*4.6)**2/184/2*e,n=Math.max(1,Math.floor(d/15)),c=l>34?'#ff8a80':l>20?'#ffc93c':'#fff';for(let i=1;i<=n;i++)disc(bx+v.x/l*i*15,by+v.y/l*i*15,4.6,c,INK,2.5)}
+    // la visée montre une part du chemin sur du plat, de plus en plus petite au fil de la partie
+    const v=this.vi&&this.trem(this.vi);if(v&&(v.x||v.y)){const l=Math.hypot(v.x,v.y),d=(l*4.6)**2/184*(this.no<6?.5:this.no<14?.3:.18)*e,n=Math.max(1,Math.floor(d/15)),c=l>34?'#ff8a80':l>20?'#ffc93c':'#fff';for(let i=1;i<=n;i++)disc(bx+v.x/l*i*15,by+v.y/l*i*15,4.6,c,INK,2.5)}
     if(this.ca<=0||this.ca>.95){const k=this.ca>0?.55+(this.ca-.95):1,q=3.3*e*k;if(k===1)ov_(b.x+.7,b.y+1.3,q,q*.9,'#1f5f2f55');disc(bx,by,q,'#fff',INK,3);x.save();x.beginPath();x.arc(bx,by,q-1.2,0,7);x.clip();this.S.forEach((p,i)=>{if(p[2]>0)disc(bx+p[0]*q*.95,by+p[1]*q*.95,q*(i%5?.13:.3)*(.4+.6*p[2]),i%5?'#c3bcd6':'#f2494f')});x.restore()}
+    if(T.q){const[X_,k]=this.poule();sp('ani/poule',X+X_*e,Y+T.q.y*e-6+Math.abs(bat(12,4)),15*e,{f:k<0?1:0})}
+    // dans le noir : on voit tout au début, puis par éclairs
+    if(T.e.includes('nuit')){const t=this.a-this.a0,o=t<2.6?0:(t%4.5)<.5?.25:1;if(o){x.globalAlpha=o;x.fillStyle='#1b1230';x.beginPath();x.rect(X,Y,e*100,e*160);x.moveTo(bx+17*e,by);x.arc(bx,by,17*e,0,Math.PI*2,true);x.fill('evenodd');x.globalAlpha=1}}
     x.restore();sp('drapeau',tx+7,ty-18,44);
     pilule('Trou '+(this.no+1)+' · Par '+T.P,84,24,18);const q=this.ess+(this.mv?0:1);pilule('Coup '+q,W/2+28,24,18);boite(W-108,8,96,32,this.ra<2?'#ff8a80':'#ffc93c',16,3);txt('Rab '+this.ra,W-60,25,19,INK);
     if(this.no===0&&!this.ess&&!v)gros_('Tire en arrière et lâche',W/2,Y+e*90,24);
@@ -1658,8 +1688,8 @@ for(const k in G)for(const f of['e','n','d','c','help','puz','niv'])Object.defin
 // jeux où un seul doigt compte à la fois
 const UN=['meles','crottes','picross','solitaire','blocs','golf','bulles'].map(k=>G[k]);
 const best=id=>store.get('best_'+id,0),aff=(g,s)=>g.fm?g.fm(s):s;
-// nouvelles règles du golf : l'ancien record ne se compare plus
-if(!store.get('golf2',0)){store.set('best_golf',0);store.set('golf2',1)}
+// règles du golf durcies : l'ancien record ne se compare plus, on le garde de côté
+if(!store.get('golf3',0)){store.set('golf_avant',store.get('best_golf',0));store.set('best_golf',0);store.set('sv_golf',null);store.set('golf3',1)}
 const niveau=()=>clamp(store.get('niv_'+cur.id,0)|0,0,2),cleT=()=>'tps_'+cur.id+(cur.niv?'_'+niveau():'');
 const fois=id=>store.get('fini_'+id,0);
 
@@ -1808,8 +1838,8 @@ if('serviceWorker' in navigator&&location.protocol.startsWith('http')){
   const old=!!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(old&&state==='menu')location.reload()});
   navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready)
-    .then(()=>{$('off').textContent='Prêt pour le mode avion · v6'})
-    .catch(()=>{$('off').textContent=old?'Prêt pour le mode avion · v6':'Pas encore enregistré hors ligne'});
+    .then(()=>{$('off').textContent='Prêt pour le mode avion · v7'})
+    .catch(()=>{$('off').textContent=old?'Prêt pour le mode avion · v7':'Pas encore enregistré hors ligne'});
 }
 </script>
 </body>
